@@ -1261,6 +1261,35 @@
     @media(max-width:650px) and (prefers-reduced-motion:reduce){
       .envelope-page.is-letter-open .envelope-boy-wrap{transform:translate(0,-5px)}
     }
+
+    /* Page seven: 10 wishes for 2027 */
+    .page-leaf-7{z-index:4}
+    .page-leaf-8{z-index:3}
+    .wishes-page-main{flex:1;min-height:0;display:flex;flex-direction:column;gap:clamp(8px,1.4vh,14px);padding:0 0 4px}
+    .wishes-intro{text-align:center;flex-shrink:0}
+    .wishes-intro h1{font:500 clamp(1.5rem,4vw,2.4rem)/1.1 Georgia,serif;margin:4px 0;color:var(--neo-text,#eef3ff)}
+    .wishes-intro p{margin:0;font-size:.88rem;color:var(--neo-muted,#b4c6dc)}
+    .wishes-list{list-style:none;margin:0;padding:0 2px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;flex:1;min-height:0;overflow-y:auto;align-content:start}
+    .wishes-list li{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;border-radius:12px;background:rgba(8,16,37,.78);border:1px solid rgba(70,227,255,.3);color:var(--neo-text,#e9eefb);font-size:.8rem;line-height:1.4;min-width:0}
+    .wishes-list .wn{flex:none;width:1.65rem;height:1.65rem;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:700;color:var(--neo-magenta,#ff4ed8);border:1px solid rgba(255,78,216,.5)}
+    .wishes-list b{display:block;color:var(--neo-cyan,#3ddeff);font-size:.86rem;margin-bottom:1px}
+    .wishes-sign{margin:0;text-align:center;font-size:.85rem;color:var(--neo-magenta,#ff4ed8);flex-shrink:0}
+    @media(max-width:560px){.wishes-list{grid-template-columns:1fr}}
+  
+    /* Page seven: our timeline */
+    .tl-page-main{flex:1;min-height:0;display:flex;flex-direction:column;gap:clamp(8px,1.4vh,14px);padding:0 0 4px}
+    .tl-intro{text-align:center;flex-shrink:0}
+    .tl-intro h1{font:500 clamp(1.5rem,4vw,2.4rem)/1.1 Georgia,serif;margin:4px 0;color:var(--neo-text,#eef3ff)}
+    .tl-intro p{margin:0;font-size:.88rem;color:var(--neo-muted,#b4c6dc)}
+    .tl-list{list-style:none;margin:0;padding:2px 4px 2px 0;flex:1;min-height:0;overflow-y:auto;position:relative}
+    .tl-list::before{content:"";position:absolute;left:15px;top:14px;bottom:14px;width:2px;background:linear-gradient(var(--neo-cyan,#3ddeff),var(--neo-magenta,#ff4ed8));opacity:.55}
+    .tl-list li{position:relative;display:flex;gap:12px;align-items:flex-start;padding:0 0 11px}
+    .tl-dot{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:1rem;background:#0a1226;border:1.5px solid var(--neo-cyan,#3ddeff);position:relative;z-index:1}
+    .tl-body{flex:1;min-width:0;padding:7px 11px;border-radius:12px;background:rgba(8,16,37,.78);border:1px solid rgba(70,227,255,.3);color:var(--neo-text,#e9eefb);font-size:.8rem;line-height:1.4}
+    .tl-body b{display:block;color:var(--neo-cyan,#3ddeff);font-size:.88rem}
+    .tl-when{display:block;font-size:.7rem;color:var(--neo-magenta,#ff4ed8);margin-bottom:1px}
+    .tl-list li.tl-next .tl-dot{border-style:dashed;border-color:var(--neo-magenta,#ff4ed8)}
+    .tl-list li.tl-next .tl-body{border-style:dashed;border-color:rgba(255,78,216,.45)}
 </style>
 </head>
 <body>
@@ -1491,7 +1520,7 @@
           </div>
         </div>
 
-      <div class="diary-under-page" id="diaryPageSeven" data-page-content="7" aria-hidden="true" inert>
+      <div class="diary-under-page" id="diaryPageSeven" data-page-content="9" aria-hidden="true" inert>
         <div class="diary-page-content final-page">
           <div class="diary-page-heading"><span class="diary-title"><i>✦</i> One last thing</span></div>
           <div class="final-page-main">
@@ -1519,6 +1548,63 @@
           </div>
         </div>
       </div>
+
+      <section class="diary-leaf page-leaf page-leaf-7" data-leaf-page="7" aria-label="Diary page seven, our timeline">
+        <div class="diary-face diary-front" id="diaryPageTimeline" data-page-content="7" aria-hidden="true" inert>
+          <div class="diary-page-content reasons-page tl-page">
+            <div class="diary-page-heading"><span class="diary-title"><i>✦</i> Our story so far</span></div>
+            <div class="tl-page-main">
+              <div class="tl-intro">
+                <h1>Our little timeline 🕰️</h1>
+                <p>How “emotionless” became my Chhipkali.</p>
+              </div>
+              <ol class="tl-list">
+                <li class=""><span class="tl-dot" aria-hidden="true">🧊</span><div class="tl-body"><span class="tl-when">At first</span><b>“Emotionless”</b>I used to call you emotionless. I had no idea what was coming.</div></li>
+                <li class=""><span class="tl-dot" aria-hidden="true">🦎</span><div class="tl-body"><span class="tl-when">Slowly, slowly</span><b>Chhipkali</b>Somewhere along the way, “emotionless” turned into my Chhipkali.</div></li>
+                <li class=""><span class="tl-dot" aria-hidden="true">💬</span><div class="tl-body"><span class="tl-when">Then</span><b>I started loving our talks</b>Talking to you became my favorite part of the day.</div></li>
+                <li class=""><span class="tl-dot" aria-hidden="true">🥔</span><div class="tl-body"><span class="tl-when">You gave me names</span><b>Bhondu, Aloo, Mister</b>You call me all of these with so much love, and I love every one of them.</div></li>
+                <li class=""><span class="tl-dot" aria-hidden="true">💍</span><div class="tl-body"><span class="tl-when">And I gave you one</span><b>My Chhipkali, my wife</b>I call you Chhipkali, and sometimes, I call you my wife too.</div></li>
+                <li class=""><span class="tl-dot" aria-hidden="true">🍼</span><div class="tl-body"><span class="tl-when">Your Bhondu</span><b>Scolded like your baby</b>Sometimes you scold me like I am your little kid, and I would not change it.</div></li>
+                <li class=""><span class="tl-dot" aria-hidden="true">💭</span><div class="tl-body"><span class="tl-when">Now</span><b>You are on my mind all day</b>From morning till night, my thoughts keep coming back to you.</div></li>
+                <li class="tl-next"><span class="tl-dot" aria-hidden="true">💖</span><div class="tl-body"><span class="tl-when">2027</span><b>Still being written</b>So many pages left, and I want every one of them with you.</div></li>
+                </ol>
+            </div>
+          </div>
+        </div>
+        <div class="diary-face diary-back" aria-hidden="true">
+          <div class="diary-back-note"><span class="diary-back-flower">✿</span><p>Every little page<br>holds a little more love.</p><small>— Shilpi's diary —</small></div>
+        </div>
+      </section>
+
+      <section class="diary-leaf page-leaf page-leaf-8" data-leaf-page="8" aria-label="Diary page eight, ten wishes for 2027">
+        <div class="diary-face diary-front" id="diaryPageWishes" data-page-content="8" aria-hidden="true" inert>
+          <div class="diary-page-content reasons-page wishes-page">
+            <div class="diary-page-heading"><span class="diary-title"><i>✦</i> My wishes for you</span></div>
+            <div class="wishes-page-main">
+              <div class="wishes-intro">
+                <h1>Ten wishes for 2027 ✨</h1>
+                <p>One for each little thing I want for you, Shilpi.</p>
+              </div>
+              <ol class="wishes-list">
+                <li><span class="wn">1</span><span><b>😊 More laughs</b>May your cute laugh never run out of reasons.</span></li>
+                <li><span class="wn">2</span><span><b>🌿 Peace</b>Calm days, a light heart, and no unnecessary tension.</span></li>
+                <li><span class="wn">3</span><span><b>🌟 Dreams</b>A step closer to every one of them, month by month.</span></li>
+                <li><span class="wn">4</span><span><b>💪 Strength</b>On tough days, may you remember how strong you really are.</span></li>
+                <li><span class="wn">5</span><span><b>🍀 Luck</b>Little lucky moments when you least expect them.</span></li>
+                <li><span class="wn">6</span><span><b>🩷 Health</b>Take care of yourself the way you take care of everyone else.</span></li>
+                <li><span class="wn">7</span><span><b>🎉 Little joys</b>Good food, nice songs and good news, all year long.</span></li>
+                <li><span class="wn">8</span><span><b>🧸 Bhondu time</b>Me being a kid, and you handling it like a pro.</span></li>
+                <li><span class="wn">9</span><span><b>🦋 Freedom</b>To be exactly who you are, always.</span></li>
+                <li><span class="wn">10</span><span><b>💞 Us</b>Whatever 2027 brings, I am always in your corner.</span></li>
+                </ol>
+              <p class="wishes-sign">With love, your Bhondu 💖</p>
+            </div>
+          </div>
+        </div>
+        <div class="diary-face diary-back" aria-hidden="true">
+          <div class="diary-back-note"><span class="diary-back-flower">✿</span><p>Every little page<br>holds a little more love.</p><small>— Shilpi's diary —</small></div>
+        </div>
+      </section>
 
       <section class="diary-leaf page-leaf page-leaf-6" data-leaf-page="6" aria-label="Diary page six, I love you in 276 languages on an interactive world map">
         <div class="diary-face diary-front" id="diaryPageSix" data-page-content="6" aria-hidden="true" inert>
@@ -1995,7 +2081,7 @@ With love, Your Mister (Bhondu)  💖</p>
         <button class="ambient-toggle" id="ambientToggle" type="button" aria-label="Play soft romantic instrumental music" aria-pressed="false" title="Soft romantic music">
           <span class="ambient-glyph" aria-hidden="true">♫</span><span class="ambient-label">Soft music</span>
         </button>
-        <div class="diary-status" id="diaryStatus" aria-live="polite">PAGE 01 / 07</div>
+        <div class="diary-status" id="diaryStatus" aria-live="polite">PAGE 01 / 09</div>
         <button class="diary-turn diary-prev" id="diaryPrevBtn" type="button" aria-label="Turn to the previous page" disabled>
           <span class="diary-turn-icon" aria-hidden="true">↶</span><span class="diary-turn-label">Previous page</span>
         </button>
@@ -2804,7 +2890,7 @@ With love, Your Mister (Bhondu)  💖</p>
     const roseZoomOutBtn = document.getElementById('roseZoomOutBtn');
     const roseZoomHint = document.getElementById('roseZoomHint');
     const rosePetalInscription = document.getElementById('rosePetalInscription');
-    const PAGE_COUNT = 7;
+    const PAGE_COUNT = 9;
     const VAULT_WIN_CHANCE_PERCENT = 0;
     const pageLeaves = Array.from(document.querySelectorAll('[data-leaf-page]'));
     const pageFaces = new Map(Array.from(document.querySelectorAll('[data-page-content]')).map(face => [Number(face.dataset.pageContent), face]));
